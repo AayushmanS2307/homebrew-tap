@@ -3,11 +3,12 @@ cask "swifttor" do
 
   on_sequoia do
     sha256 "344280cda229e6dd8ca34e67361e541379d162d772a2ee4d1d213a3395fe7246"
+
     url "https://github.com/AayushmanS2307/SwiftTor/releases/download/v#{version}/SwiftTor-macOS15-v#{version}.dmg"
   end
-
   on_tahoe :or_newer do
     sha256 "f0807c6c26b07bed087e1ee6e585870c60d1ab4f8e0f14752203d1645906eaec"
+
     url "https://github.com/AayushmanS2307/SwiftTor/releases/download/v#{version}/SwiftTor-macOS26-v#{version}.dmg"
   end
 
@@ -22,7 +23,7 @@ cask "swifttor" do
 
   conflicts_with cask: "swifttor-appkit"
   depends_on arch: :arm64
-  depends_on macos: ">= :sequoia"
+  depends_on macos: :sequoia
 
   app "SwiftTor.app"
 

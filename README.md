@@ -7,6 +7,9 @@ Official Homebrew tap for [SwiftTor](https://github.com/AayushmanS2307/SwiftTor)
 ```bash
 brew tap AayushmanS2307/tap
 
+# On Homebrew 7+, trust the third-party tap before installing:
+brew trust aayushmans2307/tap
+
 # SwiftUI app (auto-selects macOS 15 build on Sequoia, macOS 26 Liquid Glass build on Tahoe+)
 brew install --cask swifttor
 
